@@ -1,0 +1,13 @@
+com\example\election_backend\repository\VoteRepository.class
+com\example\election_backend\repository\ElectionRepository.class
+com\example\election_backend\ElectionBackendApplication.class
+com\example\election_backend\controller\ElectionController.class
+com\example\election_backend\model\Election.class
+com\example\election_backend\model\User.class
+com\example\election_backend\controller\VoteController.class
+com\example\election_backend\repository\CandidateRepository.class
+com\example\election_backend\model\Candidate.class
+com\example\election_backend\model\Vote.class
+com\example\election_backend\repository\UserRepository.class
+com\example\election_backend\controller\AuthController.class
+com\example\election_backend\controller\StatsController.class
